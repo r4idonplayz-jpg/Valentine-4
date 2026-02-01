@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Valentine for Yas</title>
+
+  <style>
+    body {
+      background: linear-gradient(#ffe6f0, #ffd6e8);
+      font-family: "Comic Sans MS", Arial, sans-serif;
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    h1 {
+      color: #ff4d88;
+      font-size: 2.4em;
+      margin-bottom: 5px;
+    }
+
+    p {
+      color: #ff6fa5;
+      font-size: 1.2em;
+      margin-bottom: 25px;
+    }
+
+    .buttons {
+      position: relative;
+      width: 260px;
+      height: 200px;
+    }
+
+    button {
+      width: 120px;
+      padding: 15px;
+      font-size: 18px;
+      border: none;
+      border-radius: 20px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    #yes {
+      background-color: #ff4d88;
+      color: white;
+    }
+
+    #no {
+      background-color: #aaa;
+      color: white;
+      position: absolute;
+      right: 0;
+      bottom: 0;
+    }
+
+    /* Hello Kitty stickers */
+    .kitty {
+      position: absolute;
+      width: 70px;
+      animation: float 6s infinite ease-in-out;
+      pointer-events: none;
+    }
+
+    .kitty1 { top: 15px; left: 15px; }
+    .kitty2 { bottom: 20px; right: 15px; animation-delay: 2s; }
+    .kitty3 { top: 50
